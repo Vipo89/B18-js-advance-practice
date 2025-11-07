@@ -1,3 +1,4 @@
+import { renderMovies } from "../functions/renderMovies";
 import { apiConfig } from "./apiConfig";
 
 export async function getMovies(container, datalist = "upcoming") {
@@ -9,6 +10,7 @@ export async function getMovies(container, datalist = "upcoming") {
          throw new Error(`No se ha podido acceder a la API: ${apiConfig.baseUrl}${datalist}`);
     }
     const data = await response.json();
+    renderMovies(data.results,container)
     console.log(data.results);
     //HAD TO ADD THE CALL TO THE FUNCTION THAT SHOWMOVIES AND ADD THE CONTAINER
   } catch (error) {
