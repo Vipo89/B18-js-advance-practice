@@ -1,4 +1,5 @@
 
+import { getMovies } from './api/apiFetch';
 import { createToolBar } from './components/createInputs';
 import './scss/style.scss'
 
@@ -8,5 +9,6 @@ function startWeb(){
 
 anchorElement.appendChild(createToolBar())
 
+getMovies();
 }
 startWeb();
