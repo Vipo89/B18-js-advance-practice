@@ -1,7 +1,15 @@
 .movie-toolbar-wrapper {
   @extend .py-2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: .5rem 3rem;
   background-color: #eee;
   border-bottom: 1px solid #ddd;
+}
+.toolbar-left{
+  display: flex;
+  gap: 2rem;
 }
 
 #movie-list-container {

@@ -1,4 +1,12 @@
+
+import { createToolBar } from './components/createInputs';
 import './scss/style.scss'
 
-document.querySelector('#app').innerHTML = `
-`
+const anchorElement = document.querySelector("#app");
+
+function startWeb(){
+
+anchorElement.appendChild(createToolBar())
+
+}
+startWeb();
