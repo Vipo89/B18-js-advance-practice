@@ -1,3 +1,4 @@
+@use "sass:color";
 .movie-toolbar-wrapper {
   @extend .py-2;
   display: flex;
@@ -65,7 +66,18 @@
     -webkit-line-clamp: 4;
   }
 }
-
+.movie-grid{
+  display: grid;
+  width: 100%;
+  padding: 50px 30px;
+  gap: 2rem;
+  background-color: #242424;
+  grid-template-columns: repeat(4,1fr)
+}
+.movie-list{
+  display:  flex;
+  flex-direction: column
+}
 .movie-list {
   @extend .my-2;
 
@@ -78,7 +90,58 @@
     -webkit-line-clamp: 2;
   }
 }
-
+.movie-card-grid{
+display: flex;
+flex-direction: column;
+text-align: center;
+padding: 15px;
+background-color:adjust-color(#242424,$lightness:5%) ;
+border: 4px solid adjust-color(#242424,$lightness:10%);
+border-radius: 10px;
+}
+.movie-card-list {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start; 
+  gap: 15px;
+  text-align: left;
+  padding: 15px;
+  background-color: adjust-color(#242424, $lightness: 5%);
+  border: 4px solid adjust-color(#242424, $lightness: 10%);
+}
+.movie-card-list .movie-description {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  font-size: 2rem;
+  margin-top: 50px; 
+}
+.movie-img{
+  border: 3px solid orange;
+  border-radius: 10px;
+  transition: 1000ms;
+  &:hover{
+  transform: scale(1.03);
+    box-shadow: 0 0 10px 4px orange;
+  }
+}
+.movie-title{
+  color: wheat;
+}
+.movie-info{
+  color: white;
+}
+.movie-description {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.4em;
+  max-height: calc(1.4em * 3);
+  width: 100%;
+  color: #fff; 
+}
 .movie-details {
   color: white;
   background-color: black;
