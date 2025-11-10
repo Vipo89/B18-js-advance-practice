@@ -4,6 +4,9 @@ export const moviesContainer = document.createElement("div")
 moviesContainer.classList.add("movie-grid")
 moviesContainer.id = "movies-container"
 
+export const detailsContainer = document.createElement("div")
+detailsContainer.classList.add("details-container")
+
 export function renderMovies(movies,container){
 
     if (!movies || movies.length === 0) {
@@ -13,8 +16,7 @@ export function renderMovies(movies,container){
     if (Array.isArray(movies)) {
         container.innerHTML = "";
         movies.forEach((movie)=> {
-            console.log(movie);
-            
+            console.log(movie);  
              container.appendChild(createCard(movie))
         })
     }

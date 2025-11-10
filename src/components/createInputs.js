@@ -11,9 +11,11 @@ export function createToolBar() {
   gridLayout.addEventListener("click", () => {
     console.log("Hola, me cambio a grid");
     moviesContainer.className = "movie-grid";
+
     Array.from(moviesContainer.children).forEach((card) => {
       card.className = "movie-card-grid";
     });
+    
   });
 
   const listLayout = document.createElement("img");

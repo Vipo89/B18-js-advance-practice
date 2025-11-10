@@ -74,10 +74,12 @@
   background-color: #242424;
   grid-template-columns: repeat(4,1fr)
 }
+
 .movie-list{
   display:  flex;
   flex-direction: column
 }
+
 .movie-list {
   @extend .my-2;
 
@@ -90,6 +92,7 @@
     -webkit-line-clamp: 2;
   }
 }
+
 .movie-card-grid{
 display: flex;
 flex-direction: column;
@@ -99,6 +102,7 @@ background-color:adjust-color(#242424,$lightness:5%) ;
 border: 4px solid adjust-color(#242424,$lightness:10%);
 border-radius: 10px;
 }
+
 .movie-card-list {
   display: flex;
   flex-direction: row;
@@ -108,7 +112,9 @@ border-radius: 10px;
   padding: 15px;
   background-color: adjust-color(#242424, $lightness: 5%);
   border: 4px solid adjust-color(#242424, $lightness: 10%);
+
 }
+
 .movie-card-list .movie-description {
   display: flex;
   flex-direction: column;
@@ -180,4 +186,97 @@ border-radius: 10px;
 
 #search-movie-input {
   border: none;
+}
+
+.detail-card {
+  display: flex;
+  width: 100vw;
+  height: 800px;
+  position: relative;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  margin-bottom: 40px;
+  background-image: url("");  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  border: 4px solid #333;
+  border-radius: 10px;
+}
+
+.movie-img {
+  width: 300px;
+  height: auto;
+  object-fit: cover;
+  flex-shrink: 0;
+  align-self: center;
+  margin-left: 20px;
+  border: 3px solid orange;
+  border-radius: 10px;
+  transition: 0.5s;
+}
+
+.movie-img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 10px 4px orange;
+}
+
+.movie-info-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 40px;
+  position: relative;
+  z-index: 1;
+  font-size: 1.2rem;
+}
+
+.movie-title {
+  font-size: 2rem;
+  color: wheat;
+  margin: 0;
+}
+
+.detail-description {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: #fff;
+}
+
+.cast-container, .crew-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cast-list, .crew-list {
+  display: flex;
+  overflow-x: auto;  
+  gap: 15px;
+  padding-bottom: 10px;
+}
+
+.cast-div, .crew-div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 120px;
+  flex-shrink: 0;
+}
+
+.cast-img, .crew-img {
+  width: 100px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 5px;
+}
+
+.cast-name, .crew-name {
+  font-weight: bold;
+  font-size: 1rem;
+  text-align: center;
+  margin: 0;
 }
