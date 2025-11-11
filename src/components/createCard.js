@@ -15,37 +15,38 @@ export function createCard(movie) {
     "src",
     `https://image.tmdb.org/t/p/w300${movie.poster_path}`
   );
-    movieImg.addEventListener("click", (e) => {
-      console.log(e.target.getAttribute("id-movie"));
-      moviesContainer.innerHTML = "";
-       moviesContainer.style.display = "none"
-       const detailsContainer = document.querySelector(".details-container");
-       getMovie(detailsContainer, movie.id);
-    });
+  movieImg.addEventListener("click", (e) => {
+    console.log(e.target.getAttribute("id-movie"));
+    document.querySelector(".grid-input").classList.add("hidden");
+    document.querySelector(".list-input").classList.add("hidden");
+    document.querySelector(".select-input").classList.add("hidden");
+    moviesContainer.classList.add("hidden");
+    const detailsContainer = document.querySelector(".details-container");
+    getMovie(detailsContainer, movie.id);
+  });
 
-  const bottomContainer = document.createElement("div")
-  bottomContainer.classList.add("movie-card-bottom")
+  const bottomContainer = document.createElement("div");
+  bottomContainer.classList.add("movie-card-bottom");
 
-  const movieTitle = document.createElement("h3")
-  movieTitle.classList.add("movie-title")
+  const movieTitle = document.createElement("h3");
+  movieTitle.classList.add("movie-title");
   movieTitle.textContent = movie.title;
 
-const movieInfo = document.createElement("p")
-movieInfo.classList.add("movie-info")
-movieInfo.textContent = `Rating: ${movie.vote_average} | ${movie.release_date}`
+  const movieInfo = document.createElement("p");
+  movieInfo.classList.add("movie-info");
+  movieInfo.textContent = `Rating: ${movie.vote_average} | ${movie.release_date}`;
 
-const movieDescription = document.createElement("p");
-movieDescription.classList.add("movie-description");
-movieDescription.textContent = movie.overview;
+  const movieDescription = document.createElement("p");
+  movieDescription.classList.add("movie-description");
+  movieDescription.textContent = movie.overview;
 
-topContainer.appendChild(movieImg)
+  topContainer.appendChild(movieImg);
 
-bottomContainer.append(movieTitle,movieInfo,movieDescription)
+  bottomContainer.append(movieTitle, movieInfo, movieDescription);
 
-movieCard.append(topContainer,bottomContainer)
-return movieCard;
+  movieCard.append(topContainer, bottomContainer);
+  return movieCard;
 }
-
 
 let moviecounter = 0;
 
@@ -55,15 +56,13 @@ export function detailsCard(movie, credits = { cast: [], crew: [] }) {
   const detailsCard = document.createElement("div");
   detailsCard.classList.add("detail-card");
   detailsCard.classList.add(`card${++moviecounter}`);
-  
+
   detailsCard.style.backgroundImage = `url(https://image.tmdb.org/t/p/w500${movie.poster_path})`;
 
- 
   const movieImg = document.createElement("img");
   movieImg.classList.add("movie-img");
   movieImg.setAttribute("id-movie", movie.id);
   movieImg.src = `https://image.tmdb.org/t/p/w300${movie.poster_path}`;
-
 
   const movieTitle = document.createElement("h2");
   movieTitle.classList.add("movie-title");
@@ -77,7 +76,6 @@ export function detailsCard(movie, credits = { cast: [], crew: [] }) {
   infoContainer.classList.add("movie-info-container");
   infoContainer.append(movieTitle, movieDescription);
 
-  
   const castContainer = document.createElement("div");
   castContainer.classList.add("cast-container");
   const castTitle = document.createElement("h3");
@@ -87,7 +85,7 @@ export function detailsCard(movie, credits = { cast: [], crew: [] }) {
   const castList = document.createElement("div");
   castList.classList.add("cast-list");
 
-  cast.forEach(actor => {
+  cast.forEach((actor) => {
     if (actor.profile_path !== null) {
       const castDiv = document.createElement("div");
       castDiv.classList.add("cast-div");
@@ -108,7 +106,6 @@ export function detailsCard(movie, credits = { cast: [], crew: [] }) {
   castContainer.appendChild(castList);
   infoContainer.appendChild(castContainer);
 
-  
   const crewContainer = document.createElement("div");
   crewContainer.classList.add("crew-container");
   const crewTitle = document.createElement("h3");
@@ -118,7 +115,7 @@ export function detailsCard(movie, credits = { cast: [], crew: [] }) {
   const crewList = document.createElement("div");
   crewList.classList.add("crew-list");
 
-  crew.forEach(member => {
+  crew.forEach((member) => {
     if (member.profile_path !== null) {
       const crewDiv = document.createElement("div");
       crewDiv.classList.add("crew-div");
@@ -138,7 +135,6 @@ export function detailsCard(movie, credits = { cast: [], crew: [] }) {
 
   crewContainer.appendChild(crewList);
   infoContainer.appendChild(crewContainer);
-
 
   detailsCard.append(movieImg, infoContainer);
 
