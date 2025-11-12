@@ -1,4 +1,5 @@
 import { getMovie, getMovies } from "../api/apiFetch";
+import { classChanger } from "../functions/classChanger";
 import { moviesContainer } from "../functions/renderMovies";
 
 export function createCard(movie) {
@@ -17,10 +18,11 @@ export function createCard(movie) {
   );
   movieImg.addEventListener("click", (e) => {
     console.log(e.target.getAttribute("id-movie"));
-    document.querySelector(".grid-input").classList.add("hidden");
-    document.querySelector(".list-input").classList.add("hidden");
-    document.querySelector(".select-input").classList.add("hidden");
-    moviesContainer.classList.add("hidden");
+    classChanger(".grid-input", false);
+    classChanger(".list-input", false);
+    classChanger(".select-input", false);
+    classChanger(".back-towards", true);
+    classChanger(".movies-container", false);
     const detailsContainer = document.querySelector(".details-container");
     getMovie(detailsContainer, movie.id);
   });

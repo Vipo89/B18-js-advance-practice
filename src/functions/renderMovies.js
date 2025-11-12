@@ -2,6 +2,7 @@ import { createCard } from "../components/createCard";
 
 export const moviesContainer = document.createElement("div")
 moviesContainer.classList.add("movie-grid")
+moviesContainer.classList.add("movies-container")
 moviesContainer.id = "movies-container"
 
 export const detailsContainer = document.createElement("div")
