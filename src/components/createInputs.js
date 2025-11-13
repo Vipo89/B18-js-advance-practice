@@ -1,5 +1,6 @@
 import { classChanger } from "../functions/classChanger";
 import { detailsContainer, moviesContainer } from "../functions/renderMovies";
+import { createSelect } from "./createSelect";
 
 export function createToolBar() {
   const toolBar = document.createElement("div");
@@ -30,11 +31,7 @@ export function createToolBar() {
     });
   });
 
-  const selectLayout = document.createElement("select");
-  selectLayout.classList.add("select-input");
 
-  const selectOption = document.createElement("option");
-  selectOption.textContent = "Test";
 
   const backToCards = document.createElement("img");
   backToCards.setAttribute("src", "../../public/left-arrow.svg");
@@ -49,7 +46,7 @@ export function createToolBar() {
     classChanger(".back-to-cards", false);
     detailsContainer.innerHTML = "";
   });
-  selectLayout.appendChild(selectOption);
+
 
   const leftGroup = document.createElement("div");
   leftGroup.classList.add("toolbar-left");
@@ -58,7 +55,7 @@ export function createToolBar() {
   rightGroup.classList.add("toolbar-right");
 
   leftGroup.append(gridLayout, listLayout, backToCards);
-  rightGroup.appendChild(selectLayout);
+  rightGroup.appendChild(createSelect());
 
   toolBar.append(leftGroup, rightGroup);
   return toolBar;
