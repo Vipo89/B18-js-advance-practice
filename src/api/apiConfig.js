@@ -3,3 +3,11 @@ export const apiConfig = {
   apiKey: "6ddb77208caf57e794c86e3e6a4db526",
   append: "?append_to_response=credits"
 };
+
+export const moviesList = {
+  "Selecciona una opción": "",
+  "En cartelera": "now_playing",
+  "Popular":"popular",
+  "Mejor valoradas": "top_rated",
+  "Próximamente":"upcoming"
+}
