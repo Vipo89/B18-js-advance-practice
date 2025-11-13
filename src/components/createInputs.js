@@ -1,3 +1,4 @@
+import { searchMovies } from "../api/apiFetch";
 import { classChanger } from "../functions/classChanger";
 import { detailsContainer, moviesContainer } from "../functions/renderMovies";
 import { createSelect } from "./createSelect";
@@ -60,3 +61,19 @@ export function createToolBar() {
   toolBar.append(leftGroup, rightGroup);
   return toolBar;
 }
+
+
+const findFilmText = document.querySelector("#search-movie-input")
+
+const findFilButton = document.querySelector("#search-movie-btn")
+
+findFilButton.addEventListener("click",(e)=>{
+e.preventDefault(); 
+const query = findFilmText.value.trim();
+  if (query.length >= 3) {
+    searchMovies(moviesContainer,query)
+  }else{
+    findFilmText.value = "";
+    findFilmText.placeholder = "Mínimo 3 caracteres"
+  }
+})
