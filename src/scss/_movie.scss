@@ -1,4 +1,5 @@
 @use "sass:color";
+@import 'mixins';
 .movie-toolbar-wrapper {
   @extend .py-2;
   display: flex;
@@ -264,6 +265,17 @@ border-radius: 10px;
   align-items: center;
   min-width: 120px;
   flex-shrink: 0;
+}
+.grid-input{
+ @include hover-highlight(1.1, 1.5, 0.3s);
+}
+
+.list-input {
+ @include hover-highlight(1.1, 1.5, 0.3s);
+}
+
+.back-towards{
+ @include hover-highlight(1.1, 1.5, 0.3s);
 }
 
 .cast-img, .crew-img {
