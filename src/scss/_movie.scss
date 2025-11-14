@@ -97,7 +97,7 @@
 .movie-card-grid {
   display: flex;
   flex-direction: column;
-  align-items: center; 
+  align-items: center;
   text-align: center;
   padding: 15px;
   background-color: adjust-color(#242424, $lightness: 5%);
@@ -118,10 +118,10 @@
   border: 4px solid adjust-color(#242424, $lightness: 10%);
 }
 .movie-card-list .movie-img {
-  width: 200px;      
-  height: 300px;     
-  object-fit: cover; 
-  flex-shrink: 0;    
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  flex-shrink: 0;
 }
 
 .movie-card-list .movie-description {
@@ -132,8 +132,8 @@
   margin-top: 50px;
 }
 .movie-img {
-  width: 100%;      
-  max-width: 300px; 
+  width: 100%;
+  max-width: 300px;
   height: auto;
   object-fit: cover;
   border: 3px solid orange;
@@ -141,12 +141,12 @@
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   transform-style: preserve-3d;
   will-change: transform, box-shadow;
-  margin-left: 0;   
+  margin-left: 0;
 }
 .movie-img:hover {
-  transform: scale(1.05) rotateX(5deg) rotateY(5deg); 
-  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.5), 0 0 15px 5px orange; 
-  cursor: pointer; 
+  transform: scale(1.05) rotateX(5deg) rotateY(5deg);
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.5), 0 0 15px 5px orange;
+  cursor: pointer;
 }
 
 .movie-info {
@@ -220,10 +220,10 @@
   border-radius: 10px;
 }
 .detail-card .movie-img {
-  width: 300px;      
-  height: auto;       
-  margin-left: 20px;  
-  align-self: center; 
+  width: 300px;
+  height: auto;
+  margin-left: 20px;
+  align-self: center;
   object-fit: cover;
   border-radius: 10px;
 }
@@ -327,13 +327,11 @@
   color: #333;
 }
 
-
 @media (max-width: 992px) {
   .movie-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
-
 
 @media (max-width: 576px) {
   .movie-grid {

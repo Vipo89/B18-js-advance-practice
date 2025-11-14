@@ -3,9 +3,6 @@ import { classChanger } from "../functions/classChanger";
 import { detailsContainer, moviesContainer } from "../functions/renderMovies";
 import { createSelect } from "./createSelect";
 
-//Function that creates the toolbar, with the grid/list buttons and also the select
-//!!!!Also includes the arrowback button!!!!
-
 export function createToolBar() {
   const toolBar = document.createElement("div");
   toolBar.classList.add("movie-toolbar-wrapper");
@@ -38,15 +35,13 @@ export function createToolBar() {
     });
   });
 
-const backToCards = document.createElement("img");
-backToCards.setAttribute("src", "../../public/left-arrow.svg");
-backToCards.classList.add("back-towards");
-backToCards.classList.add("hidden");
+  const backToCards = document.createElement("img");
+  backToCards.setAttribute("src", "../../public/left-arrow.svg");
+  backToCards.classList.add("back-towards");
+  backToCards.classList.add("hidden");
 
-backToCards.addEventListener("click", () => {
-
+  backToCards.addEventListener("click", () => {
     backToCards.classList.add("hidden");
-
 
     classChanger(".movies-container", true);
     classChanger(".grid-input", true);
@@ -56,8 +51,7 @@ backToCards.addEventListener("click", () => {
     classChanger(".back-towards", false);
 
     detailsContainer.innerHTML = "";
-});
-
+  });
 
   const leftGroup = document.createElement("div");
   leftGroup.classList.add("toolbar-left");
