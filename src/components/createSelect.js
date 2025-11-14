@@ -1,6 +1,7 @@
 import { moviesList } from "../api/apiConfig";
 import { getMovies } from "../api/apiFetch";
 
+//Create Select function, that automatically adds the values of the apiconfig.moviesList
 export function createSelect() {
   const selectCategories = document.createElement("select");
   selectCategories.classList.add("select-input");

@@ -2,6 +2,7 @@
   import { renderMovies } from "../functions/renderMovies";
   import { apiConfig } from "./apiConfig";
 
+  //Async function for getting the movies of a customURL
   export async function getMovies(container, datalist = "upcoming") {
     try {
       const response = await fetch(
@@ -13,7 +14,7 @@
       const data = await response.json();
       renderMovies(data.results,container)
       console.log(data.results);
-      //HAD TO ADD THE CALL TO THE FUNCTION THAT SHOWMOVIES AND ADD THE CONTAINER
+ 
     } catch (error) {
       console.log("Se ha producido un error:", error.message);
     }
@@ -35,6 +36,7 @@ export async function getMovie(container, id) {
     console.log("Se ha producido un error:", error);
   }
 }
+//Async function for getting the movies and also the castingCrew of a customURL
 export async function getCredits(movieId) {
   try {
     const response = await fetch(
@@ -55,6 +57,7 @@ export async function getCredits(movieId) {
   }
 }
 
+//Async function created for the input type text, where you can find a film by just typing
 export async function searchMovies(container, query) {
   try {
     if (!query) return;

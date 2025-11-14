@@ -8,6 +8,7 @@ moviesContainer.id = "movies-container"
 export const detailsContainer = document.createElement("div")
 detailsContainer.classList.add("details-container")
 
+//Function that if there's no movies show a text and if the movies contains&array it just foreach and calls the createCard
 export function renderMovies(movies,container){
 
     if (!movies || movies.length === 0) {
