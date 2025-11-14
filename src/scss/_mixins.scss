@@ -1,0 +1,10 @@
+
+@mixin hover-highlight($scale: 1.05, $brightness: 1.2, $transition: 0.3s) {
+  cursor: pointer;
+  transition: transform $transition ease, filter $transition ease;
+
+  &:hover {
+    transform: scale($scale);
+    filter: brightness($brightness);
+  }
+}
