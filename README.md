@@ -15,7 +15,7 @@ La aplicación permite:
 - Volver al listado sin perder la configuración de vista elegida.
 
 
-## 🛠️ Tecnologías Utilizadas
+##  Tecnologías Utilizadas
 
 - **HTML5**
 - **CSS / SCSS**
@@ -26,7 +26,7 @@ La aplicación permite:
 
 
 
-## 🔗 API Utilizada: TMDB
+## API Utilizada: TMDB
 
 El proyecto consume diferentes endpoints de la API de TMDB:
 
@@ -38,12 +38,12 @@ Las peticiones se realizaron usando `fetch`, procesando los datos para mostrarlo
 
 ---
 
-##  Funcionalidades Principales
+## Funcionalidades Principales
 
 ###  1. Vista Grid  
 La visualización por defecto muestra las películas organizadas en una cuadrícula responsiva:
 
-[Vista Grid](./images/Grid-View.png)
+![Vista Grid](./images/Grid-View.png)
 
 - Cards con imagen del poster.
 - Título y breve descripción.
@@ -55,7 +55,7 @@ La visualización por defecto muestra las películas organizadas en una cuadríc
 ###  2. Vista List  
 Permite reorganizar todas las películas en formato lista:
 
-[Vista List](./images/List-View.png)
+![Vista List](./images/List-View.png)
 
 - Imagen alineada a la izquierda.
 - Información a la derecha.
@@ -64,7 +64,7 @@ Permite reorganizar todas las películas en formato lista:
 
 
 
-###  3. Buscador de Películas  
+### 3. Buscador de Películas  
 Incluye un input que:
 
 - Realiza peticiones a TMDB a medida que se escribe.
@@ -73,7 +73,7 @@ Incluye un input que:
 
 
 
-###  4. Vista Detallada de Película  
+### 4. Vista Detallada de Película  
 Al hacer clic en una card se muestra una pantalla completa con:
 
 - Imagen ampliada.
