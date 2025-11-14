@@ -3,6 +3,9 @@ import { classChanger } from "../functions/classChanger";
 import { detailsContainer, moviesContainer } from "../functions/renderMovies";
 import { createSelect } from "./createSelect";
 
+//Function that creates the toolbar, with the grid/list buttons and also the select
+//!!!!Also includes the arrowback button!!!!
+
 export function createToolBar() {
   const toolBar = document.createElement("div");
   toolBar.classList.add("movie-toolbar-wrapper");
